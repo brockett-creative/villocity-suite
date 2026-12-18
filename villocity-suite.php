@@ -3,7 +3,7 @@
  * Plugin Name:       VilloCity Suite
  * Plugin URI:        https://github.com/brockett-creative/villocity-suite
  * Description:       Modular community-site toolkit from Brockett Creative Group. Turn individual modules on or off per site.
- * Version:           0.0.2
+ * Version:           0.0.3
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Author:            Brockett Creative Group, Inc.

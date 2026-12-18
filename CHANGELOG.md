@@ -2,13 +2,17 @@
 
 All notable changes to VilloCity Suite. The release workflow copies the section for each tag into the GitHub Release notes, which WordPress shows in "View version details".
 
+## [0.0.3]
+
+- Test release to comfirm update after dev break.
+
 ## [0.0.2]
 
 - Test release to confirm automatic updates.
 
 ## [0.0.1]
 
-Ground-up rebuild of the 2.x plugin.
+- Ground-up rebuild of the 2.x plugin.
 
 ### Added
 - Module system: per-site on/off from **VilloCity → Modules**, or locked via `VILLOCITY_MODULES` in wp-config.php.

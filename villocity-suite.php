@@ -19,7 +19,7 @@
 defined( 'ABSPATH' ) || exit;
 
 // Keep this in sync with the "Version:" header above. CI refuses to release if they differ.
-define( 'VILLOCITY_VERSION', '0.0.2' );
+define( 'VILLOCITY_VERSION', '0.0.3' );
 define( 'VILLOCITY_FILE', __FILE__ );
 define( 'VILLOCITY_DIR', plugin_dir_path( __FILE__ ) );
 define( 'VILLOCITY_URL', plugin_dir_url( __FILE__ ) );
